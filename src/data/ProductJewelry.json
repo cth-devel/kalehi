@@ -1,0 +1,351 @@
+[
+  {
+    "id": "jewelry-1",
+    "category": "jewelry",
+    "type": "ring",
+    "name": "Diamond Engagement Ring",
+    "gender": "women",
+    "new": true,
+    "sale": false,
+    "rate": 5,
+    "price": 1299,
+    "originPrice": 1499,
+    "brand": "Luxury Jewelers",
+    "sold": 25,
+    "quantity": 50,
+    "quantityPurchase": 1,
+    "sizes": ["6", "7", "8", "9", "10"],
+    "variation": [
+      {
+        "color": "white gold",
+        "colorCode": "#F5F5DC",
+        "colorImage": "/images/product/color/white-gold.png",
+        "image": "/images/product/jewelry/ring-engagement-1.png"
+      },
+      {
+        "color": "yellow gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/yellow-gold.png",
+        "image": "/images/product/jewelry/ring-engagement-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/ring-engagement-1.png",
+      "/images/product/jewelry/ring-engagement-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/ring-engagement-1.png",
+      "/images/product/jewelry/ring-engagement-2.png",
+      "/images/product/jewelry/ring-engagement-3.png",
+      "/images/product/jewelry/ring-engagement-4.png"
+    ],
+    "description": "Exquisite diamond engagement ring featuring a brilliant cut center stone with pave diamond accents. Crafted in premium white or yellow gold.",
+    "action": "quick shop",
+    "slug": "diamond-engagement-ring"
+  },
+  {
+    "id": "jewelry-2",
+    "category": "jewelry",
+    "type": "necklace",
+    "name": "Pearl Pendant Necklace",
+    "gender": "women",
+    "new": false,
+    "sale": true,
+    "rate": 4,
+    "price": 299,
+    "originPrice": 399,
+    "brand": "Pearl Collection",
+    "sold": 18,
+    "quantity": 30,
+    "quantityPurchase": 1,
+    "sizes": ["16", "18", "20"],
+    "variation": [
+      {
+        "color": "white pearl",
+        "colorCode": "#F8F8FF",
+        "colorImage": "/images/product/color/white-pearl.png",
+        "image": "/images/product/jewelry/necklace-pearl-1.png"
+      },
+      {
+        "color": "black pearl",
+        "colorCode": "#2F2F2F",
+        "colorImage": "/images/product/color/black-pearl.png",
+        "image": "/images/product/jewelry/necklace-pearl-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/necklace-pearl-1.png",
+      "/images/product/jewelry/necklace-pearl-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/necklace-pearl-1.png",
+      "/images/product/jewelry/necklace-pearl-2.png",
+      "/images/product/jewelry/necklace-pearl-3.png"
+    ],
+    "description": "Elegant pearl pendant necklace with a lustrous freshwater pearl suspended from a delicate chain. Perfect for both casual and formal occasions.",
+    "action": "quick shop",
+    "slug": "pearl-pendant-necklace"
+  },
+  {
+    "id": "jewelry-3",
+    "category": "jewelry",
+    "type": "earring",
+    "name": "Diamond Stud Earrings",
+    "gender": "women",
+    "new": true,
+    "sale": false,
+    "rate": 5,
+    "price": 599,
+    "originPrice": 699,
+    "brand": "Diamond Luxe",
+    "sold": 32,
+    "quantity": 75,
+    "quantityPurchase": 1,
+    "sizes": ["One Size"],
+    "variation": [
+      {
+        "color": "white gold",
+        "colorCode": "#F5F5DC",
+        "colorImage": "/images/product/color/white-gold.png",
+        "image": "/images/product/jewelry/earrings-stud-1.png"
+      },
+      {
+        "color": "platinum",
+        "colorCode": "#E5E4E2",
+        "colorImage": "/images/product/color/platinum.png",
+        "image": "/images/product/jewelry/earrings-stud-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/earrings-stud-1.png",
+      "/images/product/jewelry/earrings-stud-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/earrings-stud-1.png",
+      "/images/product/jewelry/earrings-stud-2.png",
+      "/images/product/jewelry/earrings-stud-3.png"
+    ],
+    "description": "Classic diamond stud earrings featuring brilliant cut diamonds in a timeless four-prong setting. A must-have for every jewelry collection.",
+    "action": "quick shop",
+    "slug": "diamond-stud-earrings"
+  },
+  {
+    "id": "jewelry-4",
+    "category": "jewelry",
+    "type": "bracelet",
+    "name": "Tennis Bracelet",
+    "gender": "women",
+    "new": false,
+    "sale": true,
+    "rate": 4,
+    "price": 899,
+    "originPrice": 1199,
+    "brand": "Luxury Jewelers",
+    "sold": 15,
+    "quantity": 25,
+    "quantityPurchase": 1,
+    "sizes": ["6.5", "7", "7.5", "8"],
+    "variation": [
+      {
+        "color": "white gold",
+        "colorCode": "#F5F5DC",
+        "colorImage": "/images/product/color/white-gold.png",
+        "image": "/images/product/jewelry/bracelet-tennis-1.png"
+      },
+      {
+        "color": "yellow gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/yellow-gold.png",
+        "image": "/images/product/jewelry/bracelet-tennis-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/bracelet-tennis-1.png",
+      "/images/product/jewelry/bracelet-tennis-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/bracelet-tennis-1.png",
+      "/images/product/jewelry/bracelet-tennis-2.png",
+      "/images/product/jewelry/bracelet-tennis-3.png"
+    ],
+    "description": "Elegant tennis bracelet featuring a continuous line of brilliant cut diamonds. The perfect accessory for special occasions and everyday elegance.",
+    "action": "quick shop",
+    "slug": "tennis-bracelet"
+  },
+  {
+    "id": "jewelry-5",
+    "category": "jewelry",
+    "type": "ring",
+    "name": "Wedding Band",
+    "gender": "unisex",
+    "new": false,
+    "sale": false,
+    "rate": 4,
+    "price": 399,
+    "originPrice": 499,
+    "brand": "Wedding Collection",
+    "sold": 28,
+    "quantity": 60,
+    "quantityPurchase": 1,
+    "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+    "variation": [
+      {
+        "color": "white gold",
+        "colorCode": "#F5F5DC",
+        "colorImage": "/images/product/color/white-gold.png",
+        "image": "/images/product/jewelry/ring-wedding-1.png"
+      },
+      {
+        "color": "yellow gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/yellow-gold.png",
+        "image": "/images/product/jewelry/ring-wedding-2.png"
+      },
+      {
+        "color": "rose gold",
+        "colorCode": "#E8B4B8",
+        "colorImage": "/images/product/color/rose-gold.png",
+        "image": "/images/product/jewelry/ring-wedding-3.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/ring-wedding-1.png",
+      "/images/product/jewelry/ring-wedding-2.png",
+      "/images/product/jewelry/ring-wedding-3.png"
+    ],
+    "images": [
+      "/images/product/jewelry/ring-wedding-1.png",
+      "/images/product/jewelry/ring-wedding-2.png",
+      "/images/product/jewelry/ring-wedding-3.png"
+    ],
+    "description": "Classic wedding band crafted in your choice of precious metal. A symbol of eternal love and commitment, designed to last a lifetime.",
+    "action": "quick shop",
+    "slug": "wedding-band"
+  },
+  {
+    "id": "jewelry-6",
+    "category": "jewelry",
+    "type": "necklace",
+    "name": "Layered Chain Necklace",
+    "gender": "women",
+    "new": true,
+    "sale": false,
+    "rate": 4,
+    "price": 199,
+    "originPrice": 249,
+    "brand": "Trendy Jewelry",
+    "sold": 22,
+    "quantity": 40,
+    "quantityPurchase": 1,
+    "sizes": ["16", "18", "20"],
+    "variation": [
+      {
+        "color": "gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/gold.png",
+        "image": "/images/product/jewelry/necklace-layered-1.png"
+      },
+      {
+        "color": "silver",
+        "colorCode": "#C0C0C0",
+        "colorImage": "/images/product/color/silver.png",
+        "image": "/images/product/jewelry/necklace-layered-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/necklace-layered-1.png",
+      "/images/product/jewelry/necklace-layered-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/necklace-layered-1.png",
+      "/images/product/jewelry/necklace-layered-2.png"
+    ],
+    "description": "Trendy layered chain necklace featuring multiple delicate chains of varying lengths. Perfect for creating a modern, sophisticated look.",
+    "action": "quick shop",
+    "slug": "layered-chain-necklace"
+  },
+  {
+    "id": "jewelry-7",
+    "category": "jewelry",
+    "type": "earring",
+    "name": "Hoop Earrings",
+    "gender": "women",
+    "new": false,
+    "sale": true,
+    "rate": 4,
+    "price": 149,
+    "originPrice": 199,
+    "brand": "Fashion Jewelry",
+    "sold": 35,
+    "quantity": 50,
+    "quantityPurchase": 1,
+    "sizes": ["One Size"],
+    "variation": [
+      {
+        "color": "gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/gold.png",
+        "image": "/images/product/jewelry/earrings-hoop-1.png"
+      },
+      {
+        "color": "silver",
+        "colorCode": "#C0C0C0",
+        "colorImage": "/images/product/color/silver.png",
+        "image": "/images/product/jewelry/earrings-hoop-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/earrings-hoop-1.png",
+      "/images/product/jewelry/earrings-hoop-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/earrings-hoop-1.png",
+      "/images/product/jewelry/earrings-hoop-2.png"
+    ],
+    "description": "Classic hoop earrings in a medium size, perfect for everyday wear. Crafted from high-quality materials for lasting beauty and comfort.",
+    "action": "quick shop",
+    "slug": "hoop-earrings"
+  },
+  {
+    "id": "jewelry-8",
+    "category": "jewelry",
+    "type": "bracelet",
+    "name": "Charm Bracelet",
+    "gender": "women",
+    "new": true,
+    "sale": false,
+    "rate": 4,
+    "price": 249,
+    "originPrice": 299,
+    "brand": "Charm Collection",
+    "sold": 20,
+    "quantity": 35,
+    "quantityPurchase": 1,
+    "sizes": ["6.5", "7", "7.5", "8"],
+    "variation": [
+      {
+        "color": "silver",
+        "colorCode": "#C0C0C0",
+        "colorImage": "/images/product/color/silver.png",
+        "image": "/images/product/jewelry/bracelet-charm-1.png"
+      },
+      {
+        "color": "gold",
+        "colorCode": "#FFD700",
+        "colorImage": "/images/product/color/gold.png",
+        "image": "/images/product/jewelry/bracelet-charm-2.png"
+      }
+    ],
+    "thumbImage": [
+      "/images/product/jewelry/bracelet-charm-1.png",
+      "/images/product/jewelry/bracelet-charm-2.png"
+    ],
+    "images": [
+      "/images/product/jewelry/bracelet-charm-1.png",
+      "/images/product/jewelry/bracelet-charm-2.png"
+    ],
+    "description": "Personalized charm bracelet featuring meaningful symbols and designs. Add your own charms to create a unique piece that tells your story.",
+    "action": "quick shop",
+    "slug": "charm-bracelet"
+  }
+]

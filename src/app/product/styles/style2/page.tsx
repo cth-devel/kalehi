@@ -1,0 +1,25 @@
+'use client'
+
+import React, { useState } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation';
+import TopNavThree from '@/components/Header/TopNav/TopNavThree'
+import MenuJewelrySimplified from '@/components/Header/Menu/MenuJewelrySimplified'
+import ShopFilterCanvas from '@/components/Shop/ShopFilterCanvas'
+import productData from '@/data/Product.json'
+import Footer from '@/components/Footer/Footer'
+
+export default function FilterCanvasProductTwo() {
+    const searchParams = useSearchParams()
+    const type = searchParams.get('type')
+
+    return (
+        <>
+            <TopNavThree props="style-one bg-black" slogan="New customers save 10% with the code GET10" />
+            <div id="header" className='relative w-full'>
+                <MenuJewelrySimplified props="bg-transparent" />
+            </div>
+            <ShopFilterCanvas data={productData} productPerPage={12} dataType={type} productStyle='style-2' />
+            <Footer />
+        </>
+    )
+}

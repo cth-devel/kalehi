@@ -1,0 +1,27 @@
+'use client'
+
+import React, { useState } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation';
+import TopNavThree from '@/components/Header/TopNav/TopNavThree'
+import MenuJewelrySimplified from '@/components/Header/Menu/MenuJewelrySimplified'
+import ShopBreadCrumb1 from '@/components/Shop/ShopBreadCrumb1'
+import productData from '@/data/Product.json'
+import Footer from '@/components/Footer/Footer'
+
+export default function DefaultGrid() {
+    const searchParams = useSearchParams()
+    let type = searchParams.get('type')
+    let gender = searchParams.get('gender')
+    let category = searchParams.get('category')
+
+    return (
+        <>
+            <TopNavThree props="style-one bg-black" slogan="New customers save 10% with the code GET10" />
+            <div id="header" className='relative w-full'>
+                <MenuJewelrySimplified props="bg-transparent" />
+            </div>
+            <ShopBreadCrumb1 data={productData} productPerPage={9} dataType={type} gender={gender} category={category} />
+            <Footer />      
+        </>
+    )
+}
